@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            min-height: 100vh;
+            margin: 0;
+            padding: 0;
+            background-image: url(background.png);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            font-family: sans-serif;
+        }
+
+        .window {
+            display: flex;
+            flex-direction: column;
+            width: 80%;
+            max-width: 600px;
+            height: 540px;
+            background-color: #e5e5e5;
+            box-shadow: 5px 5px 10px rgba(0,0,0,0.5);
+            position: absolute;
+            top: 50px;
+            left: 80px;
+        }
+
+        header {
+            background-color: #1a6cff;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 30px;
+            color: white;
+            padding-left: 8px;
+        }
+
+        .left {
+            display: flex;
+            align-items: center;
+        }
+
+        .right a {
+            text-decoration: none;
+            color: white;
+            margin: 0 4px;
+        }
+
+        .secondheader {
+            background-color: white;
+            gap: 20px;
+            padding-left: 10px;
+            display: flex;
+            align-items: center;
+            height: 15px;
+        }
+
+        .secondheader p {
+            font-size: small;
+        }
+
+        .thirdheader {
+            display: flex;
+            align-items: center;
+            height: 40px;
+        }
+
+        .thirdheader img {
+            width: 40px;
+            height: 40px;
+        }
+
+        .fourthheader {
+            display: flex;
+            align-items: center;
+            padding: 5px 10px;
+            border-top: 1px solid #c0c0c0;
+            gap: 6px;
+            background: #f0f0f0;
+        }
+
+        .fourthheader > p {
+            margin: 0;
+            font-size: 14px;
+            color: black;
+        }
+
+        .about {
+            display: flex;
+            align-items: center;
+            background-color: white;
+            flex-grow: 1;
+            height: 20px;
+            border: 1px solid #a0a0a0;
+            padding: 2px 5px;
+        }
+
+        .about img {
+            width: 24px;
+            height: 24px;
+        }
+
+        .about p {
+            margin: 0 10px;
+            color: black;
+        }
+
+        .arrow {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+            background-color: #dcdcdc;
+            border: 1px solid #a0a0a0;
+        }
+
+        .arrow img {
+            width: 15px;
+            height: 15px;
+        }
+
+        .maininfo {
+            background-color: white;
+            padding: 10px;
+            display: flex;
+            box-shadow: 5px 5px 10px rgba(0,0,0,0.5);
+            flex: 1;
+            overflow: hidden;
+            flex-direction: column;
+        }
+
+        .uppart {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            color: black;
+        }
+
+        .first {
+            display: flex;
+            align-items: center;
+        }
+
+        .first img {
+            width: 60px;
+            height: auto;
+        }
+
+        .first h2 {
+            font-size: smaller;
+        }
+
+        .second {
+            display: flex;
+            align-items: center;
+        }
+
+        .third {
+            display: flex;
+            align-items: center;
+        }
+
+        .third img {
+            width: 80px;
+            height: auto;
+        }
+
+        .leftpart {
+            width: 150px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            color: black;
+            border-right: 1px solid grey;
+            justify-content: space-between;
+        }
+
+        .leftpart button {
+            margin: 2px 6px;
+            font-size: smaller;
+            background-color: #e5e5e5;
+            color: black;
+            text-align: left;
+            width: 110px;
+            border: 1px solid #bfbfbf;
+            padding: 4px 6px;
+            cursor: pointer;
+        }
+
+        .rightpart {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            padding-top: 10px;
+            overflow-y: auto;
+            height: 100%;
+        }
+
+        .box1 {
+            width: 190px;
+            background-color: #f5f5f5;
+            border-radius: 6px;
+            padding: 8px;
+            position: relative;
+            cursor: pointer;
+            transition: 0.2s;
+            color: black;
+            border: 1px solid #d0d0d0;
+        }
+
+        .box1:hover {
+            background-color: #e8e8e8;
+        }
+
+        .webka {
+            width: 100%;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 4px;
+            display: block;
+        }
+
+        .card-text {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding-top: 6px;
+        }
+
+        .ava {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 2px solid black;
+            flex-shrink: 0;
+        }
+
+        .ava img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .text-block .title {
+            margin: 0;
+            font-size: 14px;
+        }
+
+        .text-block .category {
+            margin: 0;
+            font-size: 12px;
+            opacity: 0.7;
+        }
+
+        .content {
+            display: flex;
+            flex: 1;
+            overflow: hidden;
+        }
+
+        .down img {
+            width: 30px;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="window">
+        <header>
+            <div class="left">
+                <p><b>My Projects</b></p>
+            </div>
+            <div class="right">
+                <a href="#">-</a>
+                <a href="#">☐</a>
+                <a href="index.html" class="close-button">X</a>
+            </div>
+        </header>
+
+        <div class="secondheader">
+            <p><b>File</b></p>
+            <p><b>View</b></p>
+        </div>
+
+        <div class="thirdheader">
+            <img src="my_computer_icon-removebg-preview.png" alt="">
+            <p><b>About Me</b></p>
+            <img src="pdf_icon-removebg-preview.png" alt="">
+            <p><b>My Resume</b></p>
+        </div>
+
+        <div class="fourthheader">
+            <p>Address</p>
+
+            <div class="about">
+                <img src="ebay_icon-removebg-preview.png" alt="">
+                <p><b>https://www.myprojects.com</b></p>
+            </div>
+
+            <div class="arrow">
+                <img src="arrow.png" alt="">
+            </div>
+        </div>
+
+        <div class="maininfo">
+            <div class="uppart">
+                <div class="first">
+                    <img src="youtube.webp" alt="">
+                    <h2><b>MyProjects</b></h2>
+                </div>
+                <div class="second">
+                    <input class="search" type="text" placeholder="Search" style="padding:4px; margin-bottom:8px; width:150px">
+                </div>
+                <div class="third">
+                   <img src="icons.png" alt="">
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="leftpart">
+                <div class="up">
+                    <button>All</button>
+                    <button>Image</button>
+                    <button>Web</button>
+                    <button>Video</button>
+                    <button>Client</button>
+                    <button>Personal</button>
+                </div>
+                <div class="down">
+                <a href="myprojects.html"><img src="moon.png" alt=""></a>
+                </div>
+                </div>
+
+                <div class="rightpart">
+
+                    <div class="box1">
+                        <img class="webka" src="background.png" alt="">
+                        <div class="card-text">
+                            <div class="ava">
+                                <img src="avatarka.png" alt="">
+                            </div>
+                            <div class="text-block">
+                                <p class="title"><b>Adilet XP</b></p>
+                                <p class="category">Категория • Web</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="box1">
+                        <img class="webka" src="web1.webp" alt="">
+                        <div class="card-text">
+                            <div class="ava">
+                                <img src="avatarka.png" alt="">
+                            </div>
+                            <div class="text-block">
+                                <p class="title"><b>Space tourism website</b></p>
+                                <p class="category">Категория • Web</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="box1">
+                        <img class="webka" src="web2.webp" alt="">
+                        <div class="card-text">
+                            <div class="ava">
+                                <img src="avatarka.png" alt="">
+                            </div>
+                            <div class="text-block">
+                                <p class="title"><b>IP Address Tracker</b></p>
+                                <p class="category">Категория • Web</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="box1">
+                        <img class="webka" src="web3.webp" alt="">
+                        <div class="card-text">
+                            <div class="ava">
+                                <img src="avatarka.png" alt="">
+                            </div>
+                            <div class="text-block">
+                                <p class="title"><b>Conference ticket generator</b></p>
+                                <p class="category">Категория • Web</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

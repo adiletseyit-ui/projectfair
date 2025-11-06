@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <style>
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url(background.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    font-family: Tahoma, sans-serif;
+}
+.window {
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+    height: 520px;
+    background: #dcdcdc;
+    border: 2px solid #7a7a7a;
+    position: absolute;
+    top: 60px;
+    left: 80px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.4);
+}
+header {
+    background: #0055ff;
+    color: white;
+    padding: 5px 10px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.right a {
+    color: white;
+    text-decoration: none;
+    margin-left: 6px;
+    font-size: 16px;
+}
+.secondheader {
+    background: #f2f7ff;
+    padding: 3px 10px;
+    font-size: 13px;
+    border-bottom: 1px solid #bfbfbf;
+}
+.thirdheader {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 6px 10px;
+}
+.icon1 {
+   width: 23px;
+    height: 23px;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+}
+.icon1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.thirdheader p {
+    margin-right: 20px;
+    margin-left: 4px;
+}
+
+.image1 img {
+    width: 30;
+    height: auto;
+}
+.info {
+    padding: 8px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.space {
+    display: flex;
+    align-items: center;
+}
+
+.space p {
+    width: 70px;
+    margin: 0;
+}
+
+.text {
+    flex: 1;
+    height: 26px;
+    padding-left: 4px;
+}
+
+textarea.bigtext {
+    width: 100%;
+    height: 230px;
+    resize: none;
+    padding: 6px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+.end {
+    margin-top: auto;
+    background: white;
+    border-top: 1px solid #bfbfbf;
+    padding: 6px 10px;
+    font-size: 13px;
+}
+.end p {
+    margin: 0;
+}
+    </style>
+</head>
+<body>
+    <div class="window">
+
+        <header>
+            <span>Contact Me</span>
+            <div class="right">
+                <a href="#">-</a>
+                <a href="#">☐</a>
+                <a href="index.html">X</a>
+            </div>
+        </header>
+
+        <div class="secondheader">File &nbsp;&nbsp; View</div>
+
+        <div class="thirdheader">
+    <div class="icon1"><img src="linkedin-removebg-preview.png"></div><p>LinkedIn</p>
+    <div class="icon"><img src="ebay_icon-removebg-preview.png"></div><p>My Projects</p>
+    <div class="icon"><img src="pdf_icon-removebg-preview.png"></div><p>My Resume</p>
+</div>
+
+
+        <div class="info">
+            <div class="space">
+                <p>To:</p>
+                <input class="text" type="text" placeholder="Recipient Gmail">
+            </div>
+            <div class="space">
+                <p>From:</p>
+                <input class="text" type="text" placeholder="Your Gmail">
+            </div>
+            <div class="space">
+                <p>Subject:</p>
+                <input class="text" type="text" placeholder="Subject">
+            </div>
+
+            <textarea class="bigtext" placeholder="Write your message here..."></textarea>
+        </div>
+
+        <div class="end"><p>Learn more about Mitch</p></div>
+    </div>
+</body>
+</html>

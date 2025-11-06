@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            min-height: 100vh;
+            margin: 0;
+            padding: 0;
+            background-image: url(background.png);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            font-family: sans-serif;
+        }
+
+        .window {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    max-width: 600px;
+    height: 540px;
+    background-color: silver;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    position: absolute;
+    top: 50px;
+    left: 80px;
+}
+
+
+        header {
+            background-color: blue;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 30px;
+            color: aliceblue;
+            padding-left: 8px;
+        }
+
+        .left {
+            display: flex;
+            align-items: center;
+        }
+
+        .right a {
+            text-decoration: none;
+            color: white;
+            margin: 0 4px;
+        }
+
+        .secondheader {
+            background-color: aliceblue;
+            gap: 20px;
+            padding-left: 10px;
+            display: flex;
+            align-items: center;
+            height: 15px;
+        }
+
+        .secondheader p {
+            font-size: small;
+        }
+
+        .thirdheader {
+            display: flex;
+            align-items: center;
+            height: 40px;
+        }
+
+        .thirdheader img {
+            width: 40px;
+            height: 40px;
+        }
+
+        .fourthheader {
+            display: flex;
+            align-items: center;
+            padding: 5px 10px;
+            border-top: 1px solid #c0c0c0;
+            gap: 6px;
+        }
+
+        .fourthheader > p {
+            margin: 0;
+            font-size: 14px;
+            color: black;
+        }
+
+        .about {
+            display: flex;
+            align-items: center;
+            background-color: white;
+            flex-grow: 1;
+            height: 20px;
+
+            border: 1px solid #7f7f7f;
+            border-bottom-color: #ffffff;
+            border-right-color: #ffffff;
+            box-shadow: inset 1px 1px 1px #c0c0c0;
+
+            padding: 2px 5px;
+        }
+
+        .about img {
+            width: 24px;
+            height: 24px;
+        }
+
+        .about p {
+            margin: 0 10px;
+            color: black;
+        }
+
+        .arrow {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+            background-color: rgb(192, 192, 192);
+
+            border: 1px solid #7f7f7f;
+        }
+
+        .arrow img {
+            width: 15px;
+            height: 15px;
+        }
+       .maininfo {
+    background-color: rgb(23, 135, 204);
+    padding: 10px;
+    display: flex;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    flex: 1;      
+    overflow: hidden;
+}
+
+
+.leftpart {
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.box {
+    background-color: rgb(111, 187, 234);
+    border: 1px solid grey;
+    padding-bottom: 3px;
+    width: 70%;
+}
+
+.box h3 {
+    margin: 0;
+    padding: 3px 6px; 
+    font-size: smaller;
+    font-weight: bold;
+}
+
+.box p {
+    margin: 2px 6px; 
+    font-size: smaller; 
+    color: black;
+}
+
+.blue {
+    background-color: blue;
+    color: white;
+}
+
+.white {
+    background-color: white;
+    color: black;
+}
+.together img {
+    width: 60px;
+    height: 60px;
+}
+.together {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+.together p {
+    max-width: 90%;
+}
+.rightpart {
+    flex-grow: 1;
+    padding-left: 15px;
+    padding-right: 10px;
+    overflow-y: auto;
+}
+.leftpart {
+    width: 200px;
+    min-width: 170px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.end {
+    background-color: white;
+    border-top: 1px solid #c0c0c0;
+    padding: 4px 10px;
+    font-size: 13px;
+    height: 10px;
+}
+.end p {
+    display: flex;
+    align-items: center;
+    padding: 0%;
+    margin: 0%;
+}
+
+    </style>
+
+</head>
+<body>
+
+    <div class="window">
+        <header>
+            <div class="left">
+                <p><b>About Me</b></p>
+            </div>
+            <div class="right">
+                <a href="#">-</a> 
+                <a href="#">☐</a> 
+                <a href="index.html" class="close-button">X</a>
+            </div>
+        </header>
+
+        <div class="secondheader">
+            <p><b>File</b></p>
+            <p><b>View</b></p>
+        </div>
+
+        <div class="thirdheader">
+            <img src="ebay_icon-removebg-preview.png" alt="">
+            <p><b>My Projects</b></p>
+            <img src="pdf_icon-removebg-preview.png" alt="">
+            <p><b>My Resume</b></p>
+        </div>
+
+        <div class="fourthheader">
+            <p>Address</p>
+
+            <div class="about">
+                <img src="my_computer_icon-removebg-preview.png" alt="">
+                <p><b>About Me</b></p>
+            </div>
+
+            <div class="arrow">
+                <img src="arrow.png" alt="">
+            </div>
+        </div>
+        <div class="maininfo">
+            <div class="leftpart">
+                <div class="box">
+                    <div class="blue"><h3>Social links</h3></div>
+                    <p>Instagram</p>
+                    <p>Github</p>
+                    <p>LinkedIn</p>
+                </div>
+
+                <div class="box">
+                    <div class="white"><h3>Skills</h3></div>
+                    <p>Graphic Design</p>
+                    <p>Web Design</p>
+                    <p>Video Production</p>
+                    <p>UI/UX Design</p>
+                    <p>Attention to Detail</p>
+                    <p>Problem Solving</p>
+                </div>
+
+                <div class="box">
+                        <div class="white"><h3>Software</h3></div>
+                        <p>Adobe Photoshop</p>
+                        <p>VS Code</p>
+                        <p>GitHub/Copilot</p>
+                        <p>Canva</p>
+                        <p>Figma</p>
+                    </div>
+            </div>
+
+            <div class="rightpart">
+                <h1>About Me</h1>
+                <div class="together">
+                    <img src="adilet1.png" alt="">
+                    <p>Adilet is an entrepreneur and creator who loves building useful and meaningful things. Always curious and open to new ideas, Adilet enjoys exploring how technology can make life better. From a young age, there was a strong interest in how things work and how they can be improved.</p>
+                </div>
+
+                <div class="together">
+                    <img src="adilet2.png" alt="">
+                    <p>Adilet believes in learning through action. Instead of just thinking about ideas, Adilet prefers to take steps, experiment, and see real results. This approach helps to grow, gain experience, and understand how to solve problems in simple and effective ways.</p>
+                </div>
+
+                <div class="together">
+                    <img src="adilet3.png" alt="">
+                    <p>Teamwork and communication are also very important to Adilet. Working with people who share similar goals makes projects stronger and more creative. Adilet values honesty, responsibility, and respect in every collaboration.</p>
+                </div>
+
+                <div class="together">
+                    <img src="adilet4.png" alt="">
+                    <p>Looking forward, Adilet aims to continue developing skills, creating new projects, and exploring opportunities in technology and innovation. The goal is to build things that not only work well, but also inspire others and have a positive impact on the future.</p>
+                </div>
+            </div>
+        </div>
+        <div class="end"><p>Learn more about Mitch</p></div>
+    </div>
+</body>
+    </html>
+    
